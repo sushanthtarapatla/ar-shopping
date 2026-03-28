@@ -1,0 +1,47 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+#infoPanel {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  right: 20px;
+
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+
+  color: white;
+  padding: 20px;
+  border-radius: 15px;
+
+  display: none;
+
+  box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+}
+
+#title {
+  margin: 0;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+#desc {
+  margin: 10px 0;
+  font-size: 14px;
+}
+
+#buyBtn {
+  padding: 10px 15px;
+  background: linear-gradient(45deg, #ff6a00, #ff3c00);
+  border: none;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+#buyBtn:hover {
+  transform: scale(1.05);
+}
